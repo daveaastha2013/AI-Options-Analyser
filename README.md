@@ -1,39 +1,39 @@
-# 📈 Agentic Quantitative Options Research & Risk Engine
+# Agentic Quantitative Options Research & Risk Engine
 
 A high-performance quantitative financial analysis platform and multi-agent LLM intelligence system for European options pricing, volatility surface modeling, analytical Greeks computation, stress testing, and automated market research.
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
-- **🧮 Quantitative BSM Options Engine**:
+- **Quantitative BSM Options Engine**:
   - European Option Pricing with continuous dividend yield ($q$) support.
   - High-precision Implied Volatility (IV) solver combining **Newton-Raphson** (using analytical Vega derivative) with a robust **Bisection search fallback**.
   - Exact analytical computation of the **5 core Option Greeks**: Delta ($\Delta$), Gamma ($\Gamma$), Vega ($\Delta IV$), Theta ($\Theta$, daily and annual), and Rho ($\Delta r$).
 
-- **📉 Volatility Smile & 25-Delta Skew Analysis**:
+- **Volatility Smile & 25-Delta Skew Analysis**:
   - Identifies At-The-Money (ATM) strikes and computes 25-Delta Put/Call IV spreads.
   - Classifies skew dynamics (Downside Skew, Upside Skew, Flat Volatility).
 
-- **🔥 Interactive Stress-Test Heatmap Matrix**:
+- **Interactive Stress-Test Heatmap Matrix**:
   - Evaluates P&L ($\$$ and $\%$) across a 5x5 grid of Spot Price Shocks $[-20\%, -10\%, 0\%, +10\%, +20\%]$ and Volatility Shocks $[-50\%, -25\%, 0\%, +25\%, +50\%]$.
 
-- **🤖 3-Agent Groq LLM Intelligence Pipeline**:
+- **3-Agent Groq LLM Intelligence Pipeline**:
   - **Data Agent**: Validates market data integrity, spot price baseline, and option chain parameters.
   - **Quant & Risk Agent**: Analyzes analytical Greeks, volatility skew, and stress P&L matrices without manual arithmetic overrides.
   - **Research Agent**: Synthesizes validated quantitative outputs and live market news into a structured 7-section Quantitative Options Research Report.
 
-- **🌐 Live Financial Market Integration**:
+- **Live Financial Market Integration**:
   - Real-time stock quotes, option chains, and continuous dividend yield calculations via `yfinance`.
   - Dynamic interest rate fetching using the 13-Week Treasury Bill yield (`^IRX`).
   - Integrated financial news scraping with rule-based sentiment tagging.
 
-- **💻 Interactive Streamlit Dashboard**:
+- **Interactive Streamlit Dashboard**:
   - Tabbed interface featuring interactive dataframes, Plotly volatility smile curves, Plotly stress matrix heatmaps, and expandable sub-agent reports.
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```
 quant agent/
@@ -63,7 +63,7 @@ quant agent/
 
 ---
 
-## 📐 Mathematical Formulation
+## Mathematical Formulation
 
 ### 1. Black-Scholes-Merton (BSM) Option Model
 $$d_1 = \frac{\ln(S / K) + \left(r - q + \frac{1}{2}\sigma^2\right)T}{\sigma \sqrt{T}}$$
@@ -86,7 +86,7 @@ $$d_2 = d_1 - \sigma \sqrt{T}$$
 
 ---
 
-## 🛠️ Installation & Setup
+## Installation & Setup
 
 ### Prerequisites
 - Python 3.9+
@@ -118,7 +118,7 @@ GROQ_MODEL=qwen/qwen3-32b
 
 ---
 
-## 🚀 Running the Application
+## Running the Application
 
 ### Launch Streamlit Dashboard
 ```bash
@@ -128,7 +128,7 @@ Open your browser at `http://localhost:8501`.
 
 ---
 
-## 🧪 Running Unit Tests
+## Running Unit Tests
 
 Run the full test suite using `unittest` or `pytest`:
 
@@ -142,6 +142,6 @@ pytest
 
 ---
 
-## 📄 License
+## License
 
 This project is open-source under the MIT License.
