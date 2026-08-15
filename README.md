@@ -1,4 +1,4 @@
-# Agentic Quantitative Options Research & Risk Engine
+# AI Options Analyser
 
 A high-performance quantitative financial analysis platform and multi-agent LLM intelligence system for European options pricing, volatility surface modeling, analytical Greeks computation, stress testing, and automated market research.
 
